@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xgo Star Tracker Guide — v1000.0</title>
+<!-- icon embedded as base64 data URI so single-file preview shows it; icon.webp kept in package -->
+<link rel="icon" type="image/webp" href="data:image/webp;base64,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">
+<style>
+*{box-sizing:border-box}
+:root{--accent:#67e8f9;--bg:#04060f;--panel:#0a1122;--panel2:#101a33;--line:#24365e;--text:#f8fbff;--muted:#b8c7e6;--warn:#fbbf24;--good:#34d399;--violet:#a78bfa}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text)}
+body{font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;font-size:15.5px;font-weight:500;line-height:1.55;letter-spacing:.015em;-webkit-font-smoothing:antialiased;padding-left:68px;background:radial-gradient(900px 500px at 85% -10%,rgba(124,58,237,.28),transparent 60%),radial-gradient(700px 420px at 0% 0%,rgba(34,211,238,.16),transparent 55%),var(--bg)}
+body.redlight{filter:sepia(1) hue-rotate(-45deg) saturate(2.2) brightness(.72)}
+nav.rail{position:fixed;left:0;top:0;width:60px;height:100dvh;background:#060b18;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px;padding:10px 6px;overflow-y:auto;scrollbar-width:thin;z-index:10;perspective:520px}
+nav.rail button{position:relative;min-height:52px;flex:0 0 auto;transform-style:preserve-3d;color:#f8fbff;text-shadow:0 1px 3px rgba(0,0,10,.9);border:1px solid rgba(167,139,250,.55);border-radius:10px;padding:8px 2px;cursor:pointer;font:inherit;font-size:11.5px;font-weight:700;line-height:1.3;display:flex;flex-direction:column;align-items:center;gap:3px;background:radial-gradient(1.5px 1.5px at 18% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 78% 16%,#bae6fd 50%,transparent 51%),radial-gradient(1.2px 1.2px at 64% 78%,#fbcfe8 50%,transparent 51%),radial-gradient(ellipse 90% 70% at 15% 0%,rgba(168,85,247,.42),transparent 60%),radial-gradient(ellipse 90% 75% at 100% 100%,rgba(236,72,153,.28),transparent 62%),linear-gradient(150deg,#1b1145,#0b1e4b 45%,#03101f);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(2,6,20,.9),inset 0 0 14px rgba(124,58,237,.35),0 3px 0 rgba(2,6,18,.95),0 7px 14px rgba(0,0,0,.5);transition:transform .22s cubic-bezier(.2,1.65,.35,1),box-shadow .22s;animation:railPopIn .48s cubic-bezier(.2,1.65,.35,1) backwards;touch-action:manipulation}
+@keyframes railPopIn{from{opacity:0;transform:translateY(12px) translateZ(-35px) rotateX(-58deg) scale(.78)}60%{opacity:1;transform:translateY(-4px) translateZ(26px) rotateX(9deg) scale(1.07)}to{opacity:1;transform:none}}
+nav.rail button .ic{font-size:20px;line-height:1;transform:translateZ(18px);filter:drop-shadow(0 0 6px rgba(125,211,252,.85))}
+@media(hover:hover){nav.rail button:hover{transform:translateY(-3px) translateZ(24px) rotateX(7deg) rotateY(-7deg) scale(1.06);border-color:#67e8f9;box-shadow:0 6px 0 rgba(2,6,18,.95),0 14px 22px rgba(0,0,0,.55),0 0 22px rgba(168,85,247,.65)}}
+nav.rail button:active{transform:translateY(2px) scale(.96)}
+nav.rail button.on{border-color:#67e8f9;transform:translateY(-2px) translateZ(18px) scale(1.04);box-shadow:0 5px 0 rgba(2,6,18,.95),0 12px 20px rgba(0,0,0,.55),0 0 24px rgba(103,232,249,.75)}
+nav.rail button.on::after{content:"";position:absolute;inset:3px -3px;border:1.5px solid rgba(103,232,249,.85);border-radius:50%;transform:rotate(-16deg) scaleY(.62);pointer-events:none;background:radial-gradient(circle 4px at 88% 18%,#fde68a 0 55%,transparent 72%);animation:orbitRing 3.2s ease-in-out infinite}
+@keyframes orbitRing{0%,100%{transform:rotate(-16deg) scaleY(.62)}50%{transform:rotate(-11deg) scaleY(.68)}}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main{max-width:980px;margin:0 auto;padding:16px 14px 40px}
+header.top{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px;background:radial-gradient(560px 240px at 88% -30%,rgba(168,85,247,.38),transparent 62%),linear-gradient(160deg,#14224a,var(--panel));box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.brand{position:relative;isolation:isolate;min-height:300px;perspective:900px;display:flex;flex-direction:column;justify-content:flex-end}
+.brand .xgo-watermark{position:absolute;z-index:0;left:50%;top:-16px;width:clamp(250px,68vw,390px);height:clamp(250px,68vw,390px);object-fit:cover;border-radius:50%;opacity:.30;pointer-events:none;transform:translateX(-50%);filter:saturate(1.3) brightness(1.12) drop-shadow(0 26px 28px rgba(0,0,0,.65)) drop-shadow(0 0 26px rgba(103,232,249,.5));-webkit-mask-image:radial-gradient(circle,#000 54%,transparent 81%);mask-image:radial-gradient(circle,#000 54%,transparent 81%);animation:wmFloat 8s ease-in-out infinite}
+@keyframes wmFloat{0%,100%{transform:translateX(-50%) rotateX(10deg) rotateY(-13deg)}50%{transform:translateX(-51%) translateY(-12px) rotateX(4deg) rotateY(10deg) scale(1.03)}}
+.brand>div{position:relative;z-index:2}
+.kicker{color:var(--accent);font-weight:800;letter-spacing:.14em;font-size:12px;text-transform:uppercase;text-shadow:0 1px 8px #000}
+h1{font-size:clamp(30px,7vw,52px);margin:4px 0 6px;line-height:1.08;text-transform:uppercase;background:linear-gradient(92deg,#fff 8%,#a5f3fc 38%,var(--accent) 62%,#fbbf24 105%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 12px rgba(34,211,238,.35))}
+h2{font-size:clamp(20px,4.5vw,27px);margin:0 0 10px}h3{font-size:17.5px;margin:14px 0 8px}
+.sub{color:#e2ecff;margin:0;text-shadow:0 1px 10px rgba(2,8,18,.95)}
+.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:3px 11px;font-size:12px;font-weight:700;margin:10px 6px 0 0;position:relative;z-index:2;background:rgba(2,10,20,.55)}
+.badge.price{border-color:var(--warn);color:var(--warn)}
+.page{display:none}.page.on{display:block}
+.card{background:linear-gradient(155deg,rgba(22,34,66,.96),rgba(7,13,28,.96) 58%);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 16px 36px rgba(0,0,0,.5),inset 0 1px 0 rgba(224,242,254,.18)}
+.card p,.card li{color:#e8f0fd}.muted{color:var(--muted);line-height:1.55}
+.honest{border:1px solid var(--warn);color:#fde68a;background:rgba(251,191,36,.08);border-radius:10px;padding:12px;margin-bottom:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button.act{background:linear-gradient(180deg,#a5f3fc,var(--accent));color:#03202b;border:0;border-radius:9px;padding:11px 14px;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 3px 0 #0e7490,0 8px 16px rgba(0,0,0,.4)}
+button.act:active{transform:translateY(2px)}
+button.ghost{background:rgba(4,12,24,.6);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px 14px;font:inherit;font-weight:700;cursor:pointer}
+button.ghost.on{border-color:var(--accent);color:var(--accent);box-shadow:0 0 14px rgba(103,232,249,.35)}
+input[type=text],input[type=date],select{background:#04101a;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px;font:inherit;width:100%}
+label{display:block;color:var(--muted);font-size:13px;margin:10px 0 4px;font-weight:700}
+figure.xgo-diagram{margin:0 0 12px;border:1px solid rgba(103,232,249,.45);border-radius:14px;padding:14px;background:rgba(4,10,22,.85)}
+figure.xgo-diagram svg{width:100%;height:auto;display:block}
+figure.xgo-diagram figcaption{color:var(--muted);margin-top:8px}
+ul.check{list-style:none;margin:0;padding:0}
+ul.check li{border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:8px;display:flex;gap:10px;align-items:flex-start}
+ul.check input{width:22px;height:22px;flex:0 0 auto;accent-color:var(--accent)}
+ul.check li.done{opacity:.65}ul.check li.done span{text-decoration:line-through}
+.bar{height:12px;background:#04101a;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:10px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--good));width:0;transition:width .3s}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.tile{border:1px solid var(--line);border-radius:12px;padding:12px;background:linear-gradient(145deg,rgba(168,85,247,.16),rgba(8,18,38,.92));text-align:left;color:var(--text);font:inherit;cursor:pointer}
+.tile b{color:#fff;display:block}.tile span{color:var(--muted);display:block;margin-top:4px;font-size:13.5px}
+.tile.on{border-color:var(--accent);box-shadow:0 0 16px rgba(103,232,249,.4)}
+.detail{border:1px dashed rgba(103,232,249,.55);border-radius:12px;padding:14px;margin:12px 0;background:rgba(3,16,30,.8)}
+.detail h3{margin-top:0;color:var(--accent)}
+.big{font-size:clamp(34px,9vw,56px);font-weight:800;color:var(--accent);text-shadow:0 0 22px rgba(103,232,249,.55);overflow-wrap:anywhere}
+.moonface{font-size:84px;line-height:1;text-align:center;filter:drop-shadow(0 0 24px rgba(253,230,138,.55))}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:12px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.stat b{display:block;font-size:19px;color:var(--accent);overflow-wrap:anywhere}.stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+a.linkcard{display:block;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;color:var(--text);text-decoration:none;background:linear-gradient(145deg,rgba(103,232,249,.12),rgba(8,18,38,.92))}
+a.linkcard b{color:var(--accent)}a.linkcard p{color:var(--muted);margin:6px 0 0}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--good);color:var(--good);border-radius:999px;padding:1px 8px;margin-left:8px}
+.tag.third{border-color:var(--warn);color:var(--warn)}
+.linkurl{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all;color:#a5f3fc;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:8px;padding:9px 10px}
+.gloss{border:1px solid var(--line);border-radius:10px;padding:11px 12px;margin-bottom:8px;color:var(--muted)}.gloss b{color:var(--accent);display:block}
+ol.steps{line-height:1.7;padding-left:22px}
+footer{color:var(--muted);font-size:13px;line-height:1.6;padding:8px 2px}
+@media(max-width:640px){body{font-size:15px}.brand{min-height:320px}.brand .xgo-watermark{width:min(330px,86vw);height:min(330px,86vw);opacity:.27}}
+@media(prefers-reduced-motion:reduce){nav.rail button,.brand .xgo-watermark{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav class="rail" aria-label="Sections">
+<button data-page="tonight" class="on"><span class="ic">✨</span>Tonight</button>
+<button data-page="stars"><span class="ic">⭐</span>Stars</button>
+<button data-page="planets"><span class="ic">🪐</span>Planets</button>
+<button data-page="iss"><span class="ic">🛰️</span>ISS</button>
+<button data-page="moon"><span class="ic">🌙</span>Moon</button>
+<button data-page="darksky"><span class="ic">🌌</span>Dark sky</button>
+<button data-page="quiz"><span class="ic">🧠</span>Quiz</button>
+<button data-page="links"><span class="ic">🔗</span>Links</button>
+<button data-page="glossary"><span class="ic">📖</span>Glossary</button>
+<button data-page="help"><span class="ic">❓</span>Help</button>
+</nav>
+<main>
+<header class="top"><div class="brand">
+<img class="xgo-watermark" src="data:image/webp;base64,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" aria-hidden="true" alt="" title="AI-generated illustration — telescope under the Southern Cross, not a photograph">
+<div><div class="kicker">Educational guide · No live tracking</div>
+<h1>Xgo Star<br>Tracker Guide</h1>
+<p class="sub">Learn the night sky step by step: constellations, planets, spotting the International Space Station, moon phases and finding truly dark skies — with your eyes first, binoculars second.</p>
+<span class="badge">v1000.0</span><span class="badge price">Subscription: A$20/month</span><span class="badge">Guide only — not live tracking</span>
+</div></div><section id="xgo-subscribe" aria-label="Subscribe with Stripe or PayPal" style="max-width:960px;margin:14px auto;padding:14px 16px;border:1px solid rgba(255,201,71,.55);border-radius:16px;background:rgba(10,22,40,.88);color:#eef6ff;text-align:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+<a href="https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00" target="_blank" rel="noopener noreferrer" data-xgo-payment-provider="stripe" title="Subscribe safely on Stripe — A$20/month" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#635bff;color:#fff;font-weight:800;cursor:pointer;opacity:1;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;box-sizing:border-box">💳 Subscribe with Stripe — A$20/month</a>
+<button type="button" disabled aria-disabled="true" data-xgo-payment-provider="paypal" title="PayPal subscription checkout is being set up" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#ffc439;color:#111;font-weight:800;cursor:not-allowed;opacity:.75">🅿️ Subscribe with PayPal — A$20/month</button>
+</div>
+<p style="margin:10px 0 0;font-size:13px;line-height:1.45;color:#cfe3ff">Subscription only — software package + app included in the A$20/month subscription. Stripe checkout is live — tap Subscribe with Stripe to pay safely on Stripe. PayPal checkout is still being set up, so that button is not live yet and takes no payment. Pay only on Stripe checkout (or PayPal once live) — never by bank transfer, gift card or code — and cancel any time with Stripe or PayPal. No card details are entered in this app.</p>
+</section>
+</header>
+
+<div class="honest"><b>Honest limits — read this first:</b> This is an <b>educational guide only</b>. It does <b>not</b> do live tracking, does not use your GPS or camera, and cannot tell you exactly where a star, planet or the ISS is right now. Moon phase maths here is an <b>approximation</b>. For exact times and positions, check official sources (NASA, your local observatory or planetarium) linked in Links. Never look directly at the Sun, and never point binoculars or a telescope at the Sun.</div>
+
+<section class="page on" id="page-tonight">
+<figure class="xgo-diagram" aria-label="How Star Tracker Guide works diagram"><h3>🔭 How it works — picture guide</h3>
+<svg viewBox="0 0 640 170" role="img" aria-label="Step flow: Pick a dark spot, Let eyes adapt, Find a constellation, Log what you saw"><title>Star Tracker Guide step flow</title>
+<text x="320" y="30" text-anchor="middle" fill="#bae6fd" font-size="17" font-weight="bold">Stargazing: 4 easy steps</text>
+<g><rect x="10" y="55" width="140" height="86" rx="16" fill="#0b1e3d" stroke="#67e8f9" stroke-width="2"/><circle cx="80" cy="82" r="17" fill="#7c3aed"/><text x="80" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">1</text><text x="80" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Pick a dark spot</text></g>
+<text x="160" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="170" y="55" width="140" height="86" rx="16" fill="#0b1e3d" stroke="#67e8f9" stroke-width="2"/><circle cx="240" cy="82" r="17" fill="#7c3aed"/><text x="240" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">2</text><text x="240" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Eyes adapt 20 min</text></g>
+<text x="320" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="330" y="55" width="140" height="86" rx="16" fill="#0b1e3d" stroke="#67e8f9" stroke-width="2"/><circle cx="400" cy="82" r="17" fill="#7c3aed"/><text x="400" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">3</text><text x="400" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Find a pattern</text></g>
+<text x="480" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="490" y="55" width="140" height="86" rx="16" fill="#0b1e3d" stroke="#67e8f9" stroke-width="2"/><circle cx="560" cy="82" r="17" fill="#7c3aed"/><text x="560" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">4</text><text x="560" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Log what you saw</text></g>
+</svg><figcaption>Follow steps 1 to 4 in order. Guide only — check official sources for exact positions and times.</figcaption></figure>
+
+<div class="card"><h2>Plan tonight</h2>
+<p class="muted">Tell the guide your hemisphere and season and it suggests beginner targets. This is general education, not a live sky map — what is actually up depends on your exact place, date and time.</p>
+<div class="row" role="group" aria-label="Hemisphere">
+<button class="ghost hemi on" data-hemi="south">🌏 Southern hemisphere</button>
+<button class="ghost hemi" data-hemi="north">🌍 Northern hemisphere</button></div>
+<label for="seasonSel">Season (your local season)</label>
+<select id="seasonSel"><option value="summer">Summer</option><option value="autumn">Autumn</option><option value="winter">Winter</option><option value="spring">Spring</option></select>
+<div class="detail" id="tonightPlan" aria-live="polite"></div>
+<div class="row"><button class="act" id="copyPlan">Copy tonight's plan</button><span class="muted" id="copyPlanMsg"></span></div>
+</div>
+
+<div class="card"><h2>Tonight checklist</h2><p class="muted">Tick things off — saved in this browser only.</p>
+<div class="bar"><i id="checkBar"></i></div><p class="muted" id="checkCount"></p>
+<ul class="check" id="checkList"></ul>
+<div class="row"><button class="ghost" id="checkReset">Reset checklist</button></div></div>
+</section>
+
+<section class="page" id="page-stars"><div class="card"><h2>Constellations — star patterns</h2>
+<p class="muted">A constellation is a pattern people imagine between stars, plus the official patch of sky around it (there are 88). The stars in one pattern are usually at very different distances — the pattern is how they look from Earth. Tap a card to learn how to find it.</p>
+<label for="starSearch">Search constellations</label><input type="text" id="starSearch" placeholder="e.g. Southern Cross, Orion, Scorpius">
+<div class="grid" id="starGrid"></div>
+<div class="detail" id="starDetail" aria-live="polite"><h3>Pick a constellation above</h3><p>Start with the Southern Cross (south) or Orion / the Big Dipper (north) — bright, unmistakable shapes.</p></div>
+<h3>Star-hopping, the beginner skill</h3>
+<ol class="steps"><li>Find one bright, sure pattern first.</li><li>Use its stars as pointers — for example the Southern Cross long axis points toward the south celestial pole.</li><li>Move one “hand-width at arm's length” (about 10°) at a time to the next pattern.</li><li>Confirm with shape, not a single star.</li></ol>
+</div></section>
+
+<section class="page" id="page-planets"><div class="card"><h2>Planets — the wanderers</h2>
+<p class="muted">Planets shine with steady light (stars twinkle more) and stay near the ecliptic, the Sun's path across the sky. Which planets are visible changes month to month — check an official source for tonight. Tap a planet:</p>
+<div class="grid" id="planetGrid"></div>
+<div class="detail" id="planetDetail" aria-live="polite"><h3>Pick a planet above</h3><p>Venus and Jupiter are usually the easiest naked-eye planets; Saturn's rings need a small telescope.</p></div>
+<h3>Planet or star? Quick tests</h3>
+<ul><li><b>Twinkle test:</b> strong twinkling usually means a star; planets look steadier.</li>
+<li><b>Place test:</b> planets stay near the ecliptic — the same band the Sun and Moon travel.</li>
+<li><b>Move test:</b> over weeks, planets shift against the background stars. That is why “planet” means wanderer.</li></ul>
+</div></section>
+
+<section class="page" id="page-iss"><div class="card"><h2>Spotting the ISS</h2>
+<p>The International Space Station orbits about every 93 minutes, roughly 400 km up, travelling near 28,000 km/h. You see it when it is sunlit while your sky is dark — usually just after sunset or just before sunrise. It looks like a bright, steady “star” gliding silently across the sky in a few minutes. It does not blink like a plane.</p>
+<div class="honest">This guide does <b>not</b> track the ISS live and does not know your location. Get exact pass times for your town from NASA Spot the Station or your local observatory (Links page), then use the tips below.</div>
+<h3>ISS spotting tips</h3>
+<ol class="steps">
+<li><b>Get the pass time</b> for your exact location from an official source, and note the direction it rises and sets.</li>
+<li><b>Be outside 5 minutes early</b> with a clear view of that part of the sky. Let your eyes adapt; avoid phone glare.</li>
+<li><b>Look for steady motion</b> — a bright point crossing the whole sky in about 3–6 minutes, no blinking lights, no sound.</li>
+<li><b>Wave anyway</b> — astronauts sometimes photograph Earth at night, and it is tradition.</li>
+<li><b>Clouded out?</b> Passes come in seasons of a few weeks; there will be another chance.</li></ol>
+<h3>Practice pass timer</h3>
+<p class="muted">A typical bright pass lasts about 6 minutes. Practice following an imaginary pass so the real one feels easy. This timer is only a rehearsal — not a prediction.</p>
+<div class="big" id="issClock">06:00</div>
+<div class="row"><button class="act" id="issStart">Start practice pass</button><button class="ghost" id="issPause">Pause</button><button class="ghost" id="issReset">Reset</button></div>
+<p class="muted" id="issMsg" aria-live="polite">Ready when you are.</p>
+</div></section>
+
+<section class="page" id="page-moon"><div class="card"><h2>Moon phases</h2>
+<p class="muted">The Moon's phase is sunlight geometry: as the Moon orbits Earth (about 29.5 days, one synodic month), we see different amounts of its sunlit half. Pick a date for an <b>approximate</b> phase — good for planning a dark-sky night, not for navigation or tides.</p>
+<div class="moonface" id="moonFace" aria-hidden="true">🌕</div>
+<div class="stats">
+<div class="stat"><b id="moonName">—</b><span>Phase (approx)</span></div>
+<div class="stat"><b id="moonIllum">—</b><span>Illumination</span></div>
+<div class="stat"><b id="moonAge">—</b><span>Days since new</span></div>
+</div>
+<label for="moonDate">Date</label><input type="date" id="moonDate">
+<div class="row" style="margin-top:10px"><button class="ghost" id="moonPrev">− 1 day</button><button class="act" id="moonToday">Today</button><button class="ghost" id="moonNext">+ 1 day</button></div>
+<h3>The 8 phases in order</h3>
+<p>🌑 New → 🌒 Waxing crescent → 🌓 First quarter → 🌔 Waxing gibbous → 🌕 Full → 🌖 Waning gibbous → 🌗 Last quarter → 🌘 Waning crescent → back to new.</p>
+<p class="muted">“Waxing” means the lit part is growing; “waning” means shrinking. In the southern hemisphere the lit side appears mirrored compared with the north. For stargazing, nights near new moon are darkest; a full moon washes out faint stars but is great for moon-watching itself.</p>
+</div></section>
+
+<section class="page" id="page-darksky"><div class="card"><h2>Dark-sky tips</h2>
+<p class="muted">Light pollution is the biggest enemy of stargazing. Astronomers rate sky darkness on the Bortle scale, 1 (pristine) to 9 (inner city). Tap a level:</p>
+<div class="row" id="bortleRow"></div>
+<div class="detail" id="bortleDetail" aria-live="polite"></div>
+<h3>Make any sky darker</h3>
+<ul>
+<li><b>Wait 20–30 minutes</b> for full dark adaptation; one bright phone screen can reset it.</li>
+<li><b>Use red light</b> — a red torch (or this guide's red mode below) preserves night vision.</li>
+<li><b>Block local lights</b> with a fence, tree or building; look away from streetlights.</li>
+<li><b>Pick moonless nights</b> (near new moon) and clear, low-humidity air after a cold front.</li>
+<li><b>Travel a little:</b> even 30–60 minutes from a city can transform the sky. Respect private land, wildlife and local rules, and tell someone where you are going.</li>
+<li><b>Look slightly beside</b> faint objects (“averted vision”) — your peripheral vision is more light-sensitive.</li></ul>
+<div class="row"><button class="act" id="redToggle">Toggle red-light mode</button><span class="muted" id="redMsg">Red mode dims this guide for night use.</span></div>
+</div></section>
+
+<section class="page" id="page-quiz"><div class="card"><h2>Night-sky quiz</h2>
+<p class="muted">Five questions from this guide. Tap an answer — instant feedback, no account, nothing saved.</p>
+<div class="detail" id="quizBox" aria-live="polite"></div>
+<div class="row"><button class="ghost" id="quizRestart">Restart quiz</button><span class="muted" id="quizScore"></span></div>
+</div></section>
+
+<section class="page" id="page-links"><div class="card"><h2>Official sources &amp; links</h2>
+<p class="muted">Tap a card to open it in a new tab and see its full address here — handy if your preview blocks new tabs. Check these for exact positions, pass times and phases.</p>
+<div id="linkList"></div>
+<div class="detail" id="linkDetail" aria-live="polite"><h3>No link picked yet</h3><p>Tap a link card above.</p></div>
+</div></section>
+
+<section class="page" id="page-glossary"><div class="card"><h2>Glossary</h2>
+<label for="glossSearch">Search terms</label><input type="text" id="glossSearch" placeholder="e.g. ecliptic, magnitude, zenith">
+<div id="glossList" style="margin-top:12px"></div>
+</div></section>
+
+<section class="page" id="page-help"><div class="card"><h2>Help &amp; honest limits</h2>
+<h3>What this guide does</h3>
+<ul><li>Teaches constellations, planets, ISS spotting, moon phases and dark-sky skills.</li>
+<li>Approximates the moon phase for a date you pick, on your device.</li>
+<li>Saves only your tonight checklist, in this browser (localStorage).</li></ul>
+<h3>What it does not do</h3>
+<ul><li><b>No live tracking</b> of stars, planets, satellites or the ISS.</li>
+<li>No GPS, no camera, no account, no network calls except links you tap.</li>
+<li>Moon maths is approximate; ISS tips need official pass times for your town.</li>
+<li>Not affiliated with NASA, ESA or any observatory. Names belong to their owners.</li></ul>
+<h3>Safety</h3>
+<ul><li>Never look at the Sun directly or through optics without proper solar filters.</li>
+<li>Watch your footing in the dark, dress warmly, and tell someone where you will be.</li>
+<li>Respect private property and local park rules at dark-sky spots.</li></ul>
+<div class="row"><button class="act" data-goto="tonight">Back to Tonight</button><button class="ghost" data-goto="links">Official sources</button></div>
+</div></section>
+
+<footer>© 2026 Joel Garland / Xgo — All Rights Reserved. Xgo Star Tracker Guide v1000.0 · Subscription: A$20/month · Educational guide only — not live tracking. Icon is an AI-generated illustration, not a photograph. Ask first before coding; pull request only; moelzy merges.</footer>
+</main>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+function showPage(p){$$(".page").forEach(x=>x.classList.toggle("on",x.id==="page-"+p));$$("nav.rail button").forEach(b=>b.classList.toggle("on",b.dataset.page===p));window.scrollTo({top:0,behavior:"smooth"});}
+$$("nav.rail button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+$$("[data-goto]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.goto)));
+
+/* Tonight planner */
+const PLANS={
+ south:{summer:["Orion (upside-down to northern eyes) high in the evening","Taurus and the Pleiades star cluster","Canis Major and Sirius, the brightest star","The Southern Cross lower in the south-east late evening"],
+ autumn:["The Southern Cross and the two Pointers high in the south","Centaurus and the Milky Way core rising in the east late","Leo in the north","Crux pointers help you find south"],
+ winter:["Scorpius and the Milky Way core overhead","Sagittarius and its star clouds","The Southern Cross in the south-west","Saturn season often falls in these months — check official sources"],
+ spring:["Pegasus and Andromeda low in the north","Aquarius and Capricornus overhead early","The Magellanic Clouds in the south-east late","Fomalhaut, a lone bright star in the south"]},
+ north:{summer:["The Summer Triangle: Vega, Deneb, Altair","Scorpius low in the south","Sagittarius and the Milky Way core","The Big Dipper in the north-west"],
+ autumn:["Pegasus, the Great Square","Andromeda and its galaxy (dark skies)","Cassiopeia high in the north-east","Perseus rising in the east"],
+ winter:["Orion and its belt of three stars","Taurus, the Pleiades and Aldebaran","Gemini and Canis Major with Sirius","The Winter Hexagon of bright stars"],
+ spring:["Leo and its backwards question mark","Virgo and Spica","Boötes and orange Arcturus","The Big Dipper high overhead"]}};
+let hemi="south";
+function renderPlan(){const s=$("#seasonSel").value;const items=PLANS[hemi][s];
+ $("#tonightPlan").innerHTML="<h3>"+(hemi==="south"?"Southern":"Northern")+" hemisphere · "+s+"</h3><ul>"+items.map(i=>"<li>"+i+"</li>").join("")+"</ul><p class='muted'>General guide only — exact visibility depends on your place, date and time. Check an official source.</p>";}
+$$(".hemi").forEach(b=>b.addEventListener("click",()=>{hemi=b.dataset.hemi;$$(".hemi").forEach(x=>x.classList.toggle("on",x===b));renderPlan();}));
+$("#seasonSel").addEventListener("change",renderPlan);renderPlan();
+$("#copyPlan").addEventListener("click",async()=>{const t="Xgo Star Tracker Guide — tonight ("+hemi+" hemisphere, "+$("#seasonSel").value+"): "+PLANS[hemi][$("#seasonSel").value].join("; ")+". Guide only, check official sources.";
+ try{await navigator.clipboard.writeText(t);$("#copyPlanMsg").textContent="Copied ✓";}catch(e){$("#copyPlanMsg").textContent=t;}});
+
+/* Checklist */
+const CHECKS=["Checked cloud forecast and moon phase","Picked a safe, dark spot away from streetlights","Warm clothes, water and a red torch packed","Phone on low brightness / red mode","Official ISS pass time checked (if hoping to spot it)","Told someone where I will be","Eyes given 20 minutes to adapt","Logged what I saw afterwards"];
+let saved=[];try{saved=JSON.parse(localStorage.getItem("xgo-star-check")||"[]");}catch(e){saved=[];}
+function renderCheck(){$("#checkList").innerHTML=CHECKS.map((c,i)=>'<li class="'+(saved.includes(i)?"done":"")+'"><input type="checkbox" data-i="'+i+'" '+(saved.includes(i)?"checked":"")+' aria-label="'+c+'"><span>'+c+"</span></li>").join("");
+ $$("#checkList input").forEach(cb=>cb.addEventListener("change",()=>{const i=+cb.dataset.i;saved=cb.checked?[...new Set([...saved,i])]:saved.filter(x=>x!==i);try{localStorage.setItem("xgo-star-check",JSON.stringify(saved));}catch(e){}renderCheck();}));
+ $("#checkBar").style.width=(saved.length/CHECKS.length*100)+"%";$("#checkCount").textContent=saved.length+" of "+CHECKS.length+" done";}
+renderCheck();
+$("#checkReset").addEventListener("click",()=>{saved=[];try{localStorage.removeItem("xgo-star-check");}catch(e){}renderCheck();});
+
+/* Constellations */
+const STARS=[
+["Southern Cross (Crux)","South","Four bright stars in a cross, with two bright Pointers nearby in Centaurus.","Find the two Pointers, then look beside them for the smaller, tighter cross. Its long axis points toward the south celestial pole. Beware the larger, fainter False Cross nearby."],
+["Orion","Both","Three belt stars in a short straight line, with bright shoulders and knees.","The belt is unmistakable. Below it (above it from the south) hangs the sword, home to the Orion Nebula — a fuzzy patch in binoculars."],
+["Scorpius","Both, best south","A curved tail of stars ending in a stinger, with red Antares at its heart.","Trace the curve like a scorpion tail. The Milky Way core glows nearby — dark skies reward you here."],
+["Ursa Major / Big Dipper","North","Seven stars forming a saucepan or plough shape.","The two stars at the end of the bowl point to Polaris, the north star. The handle arcs to orange Arcturus: “arc to Arcturus”."],
+["Cassiopeia","North","A clear W (or M) of five bright stars.","Opposite the Big Dipper across Polaris. When one is low, the other is high."],
+["Taurus & the Pleiades","Both","A V of stars with orange Aldebaran; nearby, a tiny misty dipper of blue stars.","The Pleiades (Seven Sisters) are a young star cluster — binoculars show dozens of stars. In Australia many Aboriginal cultures hold deep stories of the Pleiades; learn them from local sources."],
+["Centaurus & the Pointers","South","Alpha and Beta Centauri, two of the sky's brightest stars, pointing at the Cross.","Alpha Centauri is the closest star system to us, about 4.4 light-years away. Omega Centauri nearby is a giant globular cluster."],
+["Leo","Both","A backwards question mark (the Sickle) with bright Regulus at its base.","A spring-evening marker in the north; a triangle of stars forms the lion's hindquarters."],
+["Sagittarius","Both, best south","A teapot shape pouring toward Scorpius, in front of the Milky Way core.","The teapot's spout points near the centre of our galaxy. Rich star clouds reward slow binocular sweeps."],
+["Cygnus","North","A cross of stars flying along the Milky Way, Deneb at its tail.","Deneb forms one corner of the Summer Triangle with Vega and Altair."]];
+function renderStars(q=""){$("#starGrid").innerHTML=STARS.map((s,i)=>({s,i})).filter(({s})=>(s[0]+" "+s[1]).toLowerCase().includes(q.toLowerCase()))
+ .map(({s,i})=>'<button class="tile" data-star="'+i+'"><b>⭐ '+s[0]+'</b><span>'+s[1]+' · '+s[2]+'</span></button>').join("")||'<p class="muted">No match — try “Orion” or “Cross”.</p>';
+ $$("[data-star]").forEach(b=>b.addEventListener("click",()=>{const s=STARS[+b.dataset.star];$$("[data-star]").forEach(x=>x.classList.toggle("on",x===b));
+  $("#starDetail").innerHTML="<h3>"+s[0]+"</h3><p><b>Best seen:</b> "+s[1]+"</p><p><b>Shape:</b> "+s[2]+"</p><p><b>How to find it:</b> "+s[3]+"</p>";}));}
+renderStars();$("#starSearch").addEventListener("input",e=>renderStars(e.target.value));
+
+/* Planets */
+const PLANETS=[
+["Mercury","☿","Hardest naked-eye planet: always near the Sun, seen low in twilight for short seasons.","Look low in the west just after sunset or east just before sunrise, only when official charts say it is well placed. Never sweep binoculars near the Sun."],
+["Venus","♀","Brightest planet — the “morning star” or “evening star”, dazzling white.","Unmissable when up. Through a telescope it shows phases like a tiny moon."],
+["Mars","♂","Distinctly orange-red; brightness varies a lot as its distance from Earth changes.","Best around opposition, roughly every 26 months, when it is closest and up all night."],
+["Jupiter","♃","Second-brightest planet, steady cream light.","Binoculars can show its four big moons as tiny dots in a line, changing night to night."],
+["Saturn","♄","Pale gold, steady; the rings need a small telescope.","Even a modest telescope at 50× shows the rings clearly — a first-view moment people remember."],
+["Uranus & Neptune","♅ ♆","Too faint for most naked eyes; binocular/telescope targets with a chart.","Use an official chart or planetarium source for their exact position — this guide does not track them."]];
+$("#planetGrid").innerHTML=PLANETS.map((p,i)=>'<button class="tile" data-planet="'+i+'"><b>'+p[1]+" "+p[0]+'</b><span>'+p[2]+'</span></button>').join("");
+$$("[data-planet]").forEach(b=>b.addEventListener("click",()=>{const p=PLANETS[+b.dataset.planet];$$("[data-planet]").forEach(x=>x.classList.toggle("on",x===b));
+ $("#planetDetail").innerHTML="<h3>"+p[1]+" "+p[0]+"</h3><p>"+p[2]+"</p><p><b>Spotting tip:</b> "+p[3]+"</p><p class='muted'>Visibility changes month to month — check an official source for tonight.</p>";}));
+
+/* ISS practice timer */
+let issLeft=360,issTimer=null;
+function issDraw(){const m=String(Math.floor(issLeft/60)).padStart(2,"0"),s=String(issLeft%60).padStart(2,"0");$("#issClock").textContent=m+":"+s;}
+$("#issStart").addEventListener("click",()=>{if(issTimer)return;$("#issMsg").textContent="Practice pass running — follow it across the sky, west to east, steady and silent.";
+ issTimer=setInterval(()=>{issLeft=Math.max(0,issLeft-1);issDraw();if(issLeft===0){clearInterval(issTimer);issTimer=null;$("#issMsg").textContent="Pass over ✓ Now check NASA Spot the Station for a real pass over your town.";}},1000);});
+$("#issPause").addEventListener("click",()=>{clearInterval(issTimer);issTimer=null;$("#issMsg").textContent="Paused at "+$("#issClock").textContent+".";});
+$("#issReset").addEventListener("click",()=>{clearInterval(issTimer);issTimer=null;issLeft=360;issDraw();$("#issMsg").textContent="Ready when you are.";});
+issDraw();
+
+/* Moon phase approximation */
+const SYNODIC=29.53058867, KNOWN_NEW=Date.UTC(2000,0,6,18,14);
+const PHASES=[["New moon","🌑"],["Waxing crescent","🌒"],["First quarter","🌓"],["Waxing gibbous","🌔"],["Full moon","🌕"],["Waning gibbous","🌖"],["Last quarter","🌗"],["Waning crescent","🌘"]];
+function moonFor(date){let age=((date.getTime()-KNOWN_NEW)/86400000)%SYNODIC;if(age<0)age+=SYNODIC;
+ const illum=(1-Math.cos(2*Math.PI*age/SYNODIC))/2;
+ const idx=Math.floor(((age/SYNODIC)*8)+0.5)%8;
+ return{age,illum,name:PHASES[idx][0],face:PHASES[idx][1]};}
+function renderMoon(){const v=$("#moonDate").value;if(!v)return;const d=new Date(v+"T12:00:00");const m=moonFor(d);
+ $("#moonFace").textContent=m.face;$("#moonName").textContent=m.name;
+ $("#moonIllum").textContent=Math.round(m.illum*100)+"%";$("#moonAge").textContent=m.age.toFixed(1);}
+function setMoonDate(d){$("#moonDate").value=d.toISOString().slice(0,10);renderMoon();}
+$("#moonDate").addEventListener("change",renderMoon);
+$("#moonToday").addEventListener("click",()=>setMoonDate(new Date()));
+$("#moonPrev").addEventListener("click",()=>{const d=new Date($("#moonDate").value+"T12:00:00");d.setDate(d.getDate()-1);setMoonDate(d);});
+$("#moonNext").addEventListener("click",()=>{const d=new Date($("#moonDate").value+"T12:00:00");d.setDate(d.getDate()+1);setMoonDate(d);});
+setMoonDate(new Date());
+
+/* Bortle scale */
+const BORTLE=[[1,"Excellent dark sky","Milky Way casts shadows; thousands of stars, zodiacal light obvious. Remote outback/desert."],
+[2,"Truly dark","Milky Way highly structured; clouds are black holes in the sky."],
+[3,"Rural sky","Milky Way still detailed; some light glow on horizon."],
+[4,"Rural/suburban transition","Milky Way visible but washed out overhead; light domes obvious."],
+[5,"Suburban sky","Milky Way faint or invisible near horizon; hundreds of stars."],
+[6,"Bright suburban","Milky Way invisible; sky greyish, maybe 500 stars."],
+[7,"Suburban/urban","Sky light grey; bright constellations only."],
+[8,"City sky","Sky white-grey; only bright stars and planets."],
+[9,"Inner city","Only the Moon, planets and a handful of brightest stars."]];
+$("#bortleRow").innerHTML=BORTLE.map(b=>'<button class="ghost bortle" data-b="'+b[0]+'">'+b[0]+"</button>").join("");
+function showBortle(n){const b=BORTLE[n-1];$$(".bortle").forEach(x=>x.classList.toggle("on",+x.dataset.b===n));
+ $("#bortleDetail").innerHTML="<h3>Bortle "+b[0]+" — "+b[1]+"</h3><p>"+b[2]+"</p>";}
+$$(".bortle").forEach(b=>b.addEventListener("click",()=>showBortle(+b.dataset.b)));showBortle(5);
+$("#redToggle").addEventListener("click",()=>{const on=document.body.classList.toggle("redlight");
+ $("#redMsg").textContent=on?"Red-light mode ON — tap again to turn off.":"Red mode dims this guide for night use.";});
+
+/* Quiz */
+const QUIZ=[
+["Which stars point to the Southern Cross?",["The two Pointers in Centaurus","Orion's belt","The Big Dipper handle"],0,"Alpha and Beta Centauri — the Pointers — aim straight at Crux."],
+["How long does the ISS take to orbit Earth?",["About 24 hours","About 93 minutes","About 29.5 days"],1,"Roughly 93 minutes at about 400 km altitude."],
+["A planet usually looks different from a star because it…",["Blinks red and green","Twinkles strongly","Shines with steadier light"],2,"Planets are tiny discs, so their light twinkles less."],
+["How long should you give your eyes to dark-adapt?",["20–30 minutes","30 seconds","No time needed"],0,"Full dark adaptation takes 20–30 minutes; red light protects it."],
+["The moon phase cycle (new to new) lasts about…",["7 days","29.5 days","365 days"],1,"One synodic month is about 29.5 days."]];
+let qIdx=0,qScore=0;
+function renderQuiz(){if(qIdx>=QUIZ.length){$("#quizBox").innerHTML="<h3>Quiz complete 🎉</h3><p>You scored "+qScore+" of "+QUIZ.length+". "+(qScore===QUIZ.length?"Night-sky ready — now go outside.":"Re-read the sections and try again.")+"</p>";$("#quizScore").textContent="Score "+qScore+"/"+QUIZ.length;return;}
+ const q=QUIZ[qIdx];$("#quizScore").textContent="Question "+(qIdx+1)+" of "+QUIZ.length+" · Score "+qScore;
+ $("#quizBox").innerHTML="<h3>"+q[0]+"</h3>"+q[1].map((a,i)=>'<div style="margin:8px 0"><button class="ghost quizAns" data-a="'+i+'" style="width:100%;text-align:left">'+a+"</button></div>").join("")+'<p class="muted" id="quizWhy"></p>';
+ $$(".quizAns").forEach(b=>b.addEventListener("click",()=>{const right=+b.dataset.a===q[2];if(right)qScore++;
+  $("#quizWhy").textContent=(right?"✓ Correct. ":"✗ Not quite. ")+q[3];
+  $$(".quizAns").forEach(x=>x.disabled=true);
+  const nx=document.createElement("button");nx.className="act";nx.textContent=qIdx+1>=QUIZ.length?"See my score":"Next question";
+  nx.addEventListener("click",()=>{qIdx++;renderQuiz();});$("#quizBox").appendChild(nx);}));}
+renderQuiz();
+$("#quizRestart").addEventListener("click",()=>{qIdx=0;qScore=0;renderQuiz();});
+
+/* Links */
+const LINKS=[
+["NASA Spot the Station","OFFICIAL","https://www.nasa.gov/spot-the-station/","Exact ISS pass times for your town — the official way to plan a sighting."],
+["NASA Moon","OFFICIAL","https://science.nasa.gov/moon/","Moon phases, eclipses and lunar science from NASA."],
+["IAU Constellations","OFFICIAL","https://www.iau.org/public/themes/constellations/","The 88 official constellations and their stories, from the International Astronomical Union."],
+["NASA Night Sky Network","OFFICIAL","https://nightsky.jpl.nasa.gov/","Find local astronomy clubs and public star parties."],
+["Stellarium Web","THIRD PARTY","https://stellarium-web.org/","A third-party planetarium in your browser for exact sky positions — not run by NASA or Xgo."],
+["timeanddate Astronomy","THIRD PARTY","https://www.timeanddate.com/astronomy/","Third-party sunrise, moon phase and planet visibility tables for your city."]];
+$("#linkList").innerHTML=LINKS.map((l,i)=>'<a class="linkcard" href="'+l[2]+'" target="_blank" rel="noopener noreferrer" data-link="'+i+'"><b>'+l[0]+'</b><span class="tag'+(l[1]==="THIRD PARTY"?" third":"")+'">'+l[1]+'</span><p>'+l[3]+'</p></a>').join("");
+$$("[data-link]").forEach(a=>a.addEventListener("click",()=>{const l=LINKS[+a.dataset.link];
+ $("#linkDetail").innerHTML="<h3>"+l[0]+"</h3><p>"+l[3]+"</p><p class='linkurl'>"+l[2]+"</p><div class='row'><button class='act' id='copyLink'>Copy link</button><span class='muted' id='copyLinkMsg'>If a new tab did not open, copy this link into your browser.</span></div>";
+ $("#copyLink").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(l[2]);$("#copyLinkMsg").textContent="Copied ✓";}catch(e){$("#copyLinkMsg").textContent=l[2];}});}));
+
+/* Glossary */
+const GLOSS=[["Magnitude","Brightness scale: lower is brighter. Sirius is about −1.5; the faintest naked-eye stars are about +6."],
+["Ecliptic","The Sun's apparent path across the sky; the Moon and planets stay near it."],
+["Zenith","The point directly overhead. Stars near it suffer least from haze and light glow."],
+["Light-year","Distance light travels in a year, about 9.5 trillion km. Alpha Centauri is about 4.4 light-years away."],
+["Opposition","When a planet is opposite the Sun in our sky — up all night and usually closest and brightest."],
+["Conjunction","When two objects appear close together in the sky, though far apart in space."],
+["Celestial pole","The point the sky appears to rotate around. The Southern Cross points near the south one; Polaris sits near the north one."],
+["Averted vision","Looking slightly beside a faint object so light falls on more sensitive parts of your eye."],
+["Bortle scale","1–9 rating of sky darkness, from pristine (1) to inner city (9)."],
+["Synodic month","New moon to new moon, about 29.5 days — the phase cycle."],
+["Globular cluster","A dense ball of hundreds of thousands of old stars, like Omega Centauri."],
+["Nebula","A cloud of gas and dust; the Orion Nebula is a star-forming one visible in binoculars."]];
+function renderGloss(q=""){$("#glossList").innerHTML=GLOSS.filter(g=>(g[0]+" "+g[1]).toLowerCase().includes(q.toLowerCase()))
+ .map(g=>'<div class="gloss"><b>'+g[0]+"</b>"+g[1]+"</div>").join("")||'<p class="muted">No match.</p>';}
+renderGloss();$("#glossSearch").addEventListener("input",e=>renderGloss(e.target.value));
+</script></body></html>
